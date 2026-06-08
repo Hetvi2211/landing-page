@@ -30,3 +30,5 @@ This project was created using AI-assisted development with:
 - ChatGPT
 - Claude AI
 
+
+
