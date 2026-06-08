@@ -30,7 +30,3 @@ This project was created using AI-assisted development with:
 - ChatGPT
 - Claude AI
 
-## 📸 Screenshots
-
-### Desktop View
-![Desktop Screenshot](./screenshots/desktop.png)
