@@ -24,13 +24,17 @@ A modern responsive SaaS landing page built using React, Tailwind CSS, and Frame
 ```bash
 npm install
 npm run dev
+```
 
+## 🤖 AI Workflow
 
-
-##  🤖 AI Workflow
 This project was created using AI-assisted development with:
+
 - ChatGPT
 - Claude AI
 
+## 📸 Screenshots
 
+### Desktop View
 
+![Desktop Screenshot](./Screenshot/desktop.png)
