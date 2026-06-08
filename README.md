@@ -27,7 +27,7 @@ npm run dev
 
 
 
-## 🤖 AI Workflow
+##  🤖 AI Workflow
 This project was created using AI-assisted development with:
 - ChatGPT
 - Claude AI
